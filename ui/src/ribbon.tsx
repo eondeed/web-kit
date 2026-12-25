@@ -1,4 +1,5 @@
-import { formatInt, sigAlg, type BlockRow } from "@eondeed/sdk";
+import { formatInt, sigAlg } from "@eondeed/kit";
+import type { BlockRow } from "@eondeed/sdk";
 import { AppLink, cx } from "./core";
 import { useMessages } from "./i18n";
 import { uiText } from "./text";

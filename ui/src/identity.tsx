@@ -1,4 +1,4 @@
-import { shortHash, splitHash } from "@eondeed/sdk";
+import { shortHash, splitHash } from "@eondeed/kit";
 import type { ReactNode } from "react";
 import { AppLink, CopyButton, cx } from "./core";
 

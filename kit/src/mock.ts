@@ -1,28 +1,30 @@
 // 演示数据：一条在浏览器里生成的假链，接口与 rwascan 完全一样。
 // 只用于没有节点时开发界面和跑界面测试，页面上会明确标出“演示数据”。
 
-import type { Api, AssetQuery, TxQuery } from "./client";
-import { ApiError } from "./client";
-import type {
-  AccountDetail,
-  AssetDetail,
-  AssetRow,
-  AssetStep,
-  BlockDetail,
-  BlockRow,
-  ChainParams,
-  ConsensusState,
-  NodeInfo,
-  Page,
-  PageParams,
-  Params,
-  StreamHandlers,
-  Summary,
-  Totals,
-  TxDetail,
-  TxRow,
-  TxType,
-} from "./types";
+import {
+  ApiError,
+  type AccountDetail,
+  type Api,
+  type AssetDetail,
+  type AssetQuery,
+  type AssetRow,
+  type AssetStep,
+  type BlockDetail,
+  type BlockRow,
+  type ChainParams,
+  type ConsensusState,
+  type NodeInfo,
+  type Page,
+  type PageParams,
+  type Params,
+  type StreamHandlers,
+  type Summary,
+  type Totals,
+  type TxDetail,
+  type TxQuery,
+  type TxRow,
+  type TxType,
+} from "@eondeed/sdk";
 
 export interface MockOptions {
   /** 随机种子。同一个种子生成同一条链。 */

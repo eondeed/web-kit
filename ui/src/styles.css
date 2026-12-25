@@ -1,4 +1,5 @@
-@import "tailwindcss";
+/* 只从写明的目录里找类名：这里是共用组件，各应用在自己的 index.css 里加上自己的。 */
+@import "tailwindcss" source(none);
 @source "./";
 
 /*

@@ -65,7 +65,7 @@ const en: typeof zh = {
   },
 };
 
-export const sdkText: Dict<typeof zh> = { zh, en };
+export const kitText: Dict<typeof zh> = { zh, en };
 
 /**
  * rwascan 的错误说明是中文的。英文界面按错误码换成英文；

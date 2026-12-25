@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from "vitest";
-import { nodeErrorText } from "./client";
-import { consensusStepLabel, formatAmount, formatBytes, formatDuration, retentionLabel, shortHash, splitHash, timeAgo } from "./format";
+import { nodeErrorText } from "./errors";
+import { consensusStepLabel, formatBytes, formatDuration, retentionLabel, shortHash, splitHash, timeAgo } from "./format";
 import { getLang, setLang } from "./i18n";
 import { createMockApi } from "./mock";
 
@@ -9,7 +9,7 @@ it("默认语言是英文", () => {
 });
 
 it("节点会返回的共识阶段都有两种语言的名字", () => {
-  // 与 internal/consensus/types.go 的 Step.String 一致。
+  // 与 eondeed/eondeed 仓库里 internal/consensus/types.go 的 Step.String 一致。
   for (const step of ["new-height", "propose", "prevote", "precommit", "unknown"]) {
     setLang("zh");
     expect(consensusStepLabel(step)).toMatch(/^\p{Script=Han}+$/u);
@@ -18,20 +18,7 @@ it("节点会返回的共识阶段都有两种语言的名字", () => {
   }
 });
 
-describe("formatAmount", () => {
-  it("把最小单位换算成 RWC", () => {
-    expect(formatAmount("25000000")).toBe("25");
-    expect(formatAmount("1500000")).toBe("1.5");
-    expect(formatAmount("12345")).toBe("0.012345");
-    expect(formatAmount("0")).toBe("0");
-    expect(formatAmount(1_000_000_000_000n)).toBe("1,000,000");
-  });
-  it("超过 2^53 的金额不丢精度", () => {
-    expect(formatAmount("18446744073709551615")).toBe("18,446,744,073,709.551615");
-  });
-});
-
-describe("其他格式化", () => {
+describe("格式化", () => {
   beforeEach(() => setLang("zh"));
   it("字节数", () => {
     expect(formatBytes(2420)).toBe("2.36 KB");

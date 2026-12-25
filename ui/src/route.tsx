@@ -1,4 +1,5 @@
-import { timeAgo, type AssetStatus, type AssetStep } from "@eondeed/sdk";
+import { timeAgo } from "@eondeed/kit";
+import type { AssetStatus, AssetStep } from "@eondeed/sdk";
 import { CircleCheckBig } from "lucide-react";
 import type { ReactNode } from "react";
 import { AppLink, cx } from "./core";

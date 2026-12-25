@@ -1,4 +1,5 @@
-import { formatBytes, sigAlg, sigAlgRole, tierLabel, txTypeLabel, type Tier, type TxType } from "@eondeed/sdk";
+import { formatBytes, sigAlg, sigAlgRole, tierLabel, txTypeLabel } from "@eondeed/kit";
+import type { Tier, TxType } from "@eondeed/sdk";
 import { ArrowLeftRight, CircleCheckBig, KeyRound, Send, Stamp, type LucideIcon } from "lucide-react";
 import { cx } from "./core";
 import { useLang, useMessages } from "./i18n";

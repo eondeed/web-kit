@@ -1,4 +1,4 @@
-// 正式 logo。路径原样取自 logo kit（packages/ui/brand/Standard/EonDeed.svg 和 EonDeed-English.svg），
+// 正式 logo。路径原样取自 logo kit（brand/Standard/EonDeed.svg 和 EonDeed-English.svg），
 // 只把写死的颜色换成主题变量：浅色主题是 kit 的 Standard 配色，深色主题是 Dark 配色。
 // 用法按 kit 的 README：等比缩放，四周留白不少于图形高度的 1/4，不加阴影和描边，小尺寸只用 Mark。
 import { useLang } from "./i18n";

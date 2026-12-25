@@ -1,5 +1,5 @@
 // 共用组件的文字。
-import { formatBytes, plural, type Dict } from "@eondeed/sdk";
+import { formatBytes, plural, type Dict } from "@eondeed/kit";
 
 const zh = {
   toLight: "切换到浅色主题",

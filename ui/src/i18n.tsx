@@ -1,4 +1,4 @@
-import { getLang, setLang, subscribeLang, type Dict, type Lang } from "@eondeed/sdk";
+import { getLang, setLang, subscribeLang, type Dict, type Lang } from "@eondeed/kit";
 import { useSyncExternalStore } from "react";
 import { cx, moveRadio } from "./core";
 
